@@ -1,16 +1,26 @@
-# React + Vite
+React Practice Assignments
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+This repository contains my first React practice apps built using Vite + React.
 
-Currently, two official plugins are available:
+Assignments
+1. Counter App
+  Increment, decrement, and reset a counter.
+  Prevents the counter from going below 0.
+  Shows a warning message when trying to go negative.
+  Built using useState and conditional rendering.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+2. Greeting Component
+  Displays a greeting message using props.
+  If a name prop is provided → "Hello, {name}!"
+  If no name prop is passed → "Hello, Guest!"
 
-## React Compiler
+  How to Run
+# Clone the repo
+git clone <your-repo-url>
+cd <repo-folder>
 
-The React Compiler is not enabled on this template. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+# Install dependencies
+npm install
 
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+# Start dev server
+npm run dev
